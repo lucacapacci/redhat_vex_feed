@@ -24,7 +24,7 @@ jobs:
           # Check if we have year directories (e.g., 2024, 2025). 
           # If not, we assume this is the first run.
           FIRST_RUN=true
-          if ls -d 20*/ >/dev/null 2>&1; then
+          if ls -d 320*/ >/dev/null 2>&1; then
             FIRST_RUN=false
           fi
 
