@@ -56,8 +56,8 @@ jobs:
             # 1. Download changes.csv
             curl -s -o changes.csv "$BASE_URL/changes.csv"
             
-            # 2. Calculate the threshold (3 hours ago in seconds)
-            THRESHOLD=$(date -d '3 hours ago' +%s)
+            # 2. Calculate the threshold (24 hours ago in seconds)
+            THRESHOLD=$(date -d '24 hours ago' +%s)
             echo "Checking for changes after: $(date -d @$THRESHOLD)"
 
             # 3. Process the CSV
